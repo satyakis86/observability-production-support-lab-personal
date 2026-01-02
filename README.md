@@ -1,74 +1,27 @@
-observability-production-support-lab/
-│
-├── README.md
-│
-├── architecture/
-│   ├── system-architecture.png
-│   ├── monitoring-architecture.png
-│   └── data-flow-diagram.png
-│
-├── app/
-│   ├── Dockerfile
-│   ├── app.py
-│   ├── requirements.txt
-│   └── README.md
-│
-├── database/
-│   ├── docker-compose.yml
-│   ├── schema.sql
-│   └── README.md
-│
-├── observability/
-│   ├── datadog/
-│   │   ├── agent-installation.md
-│   │   ├── apm-configuration.md
-│   │   ├── log-collection.md
-│   │   ├── dashboards.md
-│   │   └── alerts.md
-│   │
-│   ├── synthetic-monitoring/
-│   │   └── health-checks.md
-│   │
-│   └── screenshots/
-│       ├── apm-traces.png
-│       ├── latency-dashboard.png
-│       ├── error-rate-alert.png
-│       └── infra-metrics.png
-│
-├── runbooks/
-│   ├── high-latency.md
-│   ├── application-crash.md
-│   ├── database-slow-queries.md
-│   └── cpu-memory-saturation.md
-│
-├── incidents/
-│   ├── INC-001-high-latency.md
-│   ├── INC-002-application-crash.md
-│   └── INC-003-cpu-spike.md
-│
-├── rca/
-│   ├── RCA-001-high-latency.md
-│   ├── RCA-002-application-crash.md
-│   └── RCA-003-resource-exhaustion.md
-│
-├── metrics/
-│   ├── slo-sla-definitions.md
-│   ├── mttr-mtbf.md
-│   └── alert-noise-reduction.md
-│
-├── automation/
-│   ├── alert-simulation.sh
-│   ├── load-generator.py
-│   └── chaos-testing.md
-│
-├── security/
-│   ├── secrets-management.md
-│   └── access-control.md
-│
-├── ci-cd/
-│   └── pipeline-overview.md
-│
-└── docs/
-    ├── setup-guide.md
-    ├── troubleshooting.md
-    └── lessons-learned.md
+# Observability & Production Support Lab
+
+## Overview
+This project demonstrates end-to-end observability, monitoring, and incident management for a production-like SaaS application.
+
+## Architecture
+- Python Flask application
+- MySQL database
+- Datadog APM, Infrastructure, Logs, Synthetic Monitoring
+- Linux-based deployment using Docker
+
+## Key Capabilities
+- Real-time performance monitoring (latency, error rate, throughput)
+- Proactive alerting and synthetic health checks
+- Incident simulation and RCA documentation
+- MTTR and SLA tracking
+
+## Incident Scenarios
+- High API latency
+- Application crash
+- CPU and memory saturation
+- Database performance degradation
+
+## Outcome
+- Faster incident detection
+- Improved root cause visibility
+- Reduced mean time to resolution (MTTR)
